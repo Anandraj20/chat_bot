@@ -1,0 +1,81 @@
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.5s ease;
+}
+
+.popup-box {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  animation: popScale 0.5s ease;
+}
+
+.popup-box h2 {
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #25d366, #128c7e);
+ background-clip: text;
+color: transparent;
+
+}
+
+.popup-box p {
+  font-size: 14px;
+  color: #555;
+}
+
+.popup-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 25px;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+  font-size: 14px;
+}
+
+.popup-box button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.popup-box button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.6);
+}
+
+@keyframes popScale {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
